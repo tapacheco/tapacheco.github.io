@@ -1,0 +1,35 @@
+:root { --text:#222; --muted:#5f6673; --line:#e2e4e9; --accent:#2b4c8c; --night:#0f1830; }
+* { box-sizing:border-box; }
+body { margin:0; color:var(--text); background:#fff; font:17px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif; }
+a { color:var(--accent); }
+.wrap { max-width:860px; margin:0 auto; padding:0 20px; }
+.top { border-bottom:1px solid var(--line); }
+.top .wrap { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:4px 24px; }
+.brand { font-weight:700; color:var(--text); text-decoration:none; padding:14px 0; }
+nav { display:flex; flex-wrap:wrap; gap:0 20px; }
+nav a { color:var(--muted); text-decoration:none; padding:14px 0 11px; border-bottom:3px solid transparent; }
+nav a:hover, nav a[aria-current] { color:var(--accent); border-bottom-color:var(--accent); }
+h1 { font-size:2rem; line-height:1.2; margin:40px 0 12px; }
+h2 { font-size:1.25rem; margin:36px 0 10px; }
+.hero { background:var(--night) url(cluster.svg) right center / auto 100% no-repeat; color:#fff; padding:72px 0; }
+.hero h1 { margin:0 0 12px; font-size:2.4rem; }
+.hero p { max-width:30rem; margin:0; color:#d5daea; }
+.about { display:flex; gap:32px; align-items:center; margin-top:40px; }
+.about img { width:170px; height:170px; border-radius:50%; object-fit:cover; flex-shrink:0; }
+.cards { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:36px; }
+.card { border:1px solid var(--line); border-radius:8px; padding:18px; text-decoration:none; color:var(--muted); }
+.card strong { display:block; color:var(--accent); }
+.card:hover { border-color:var(--accent); }
+ul { padding-left:1.2rem; } li { margin-bottom:10px; }
+small { display:block; color:var(--muted); }
+footer { border-top:1px solid var(--line); margin-top:56px; padding:20px 0 32px; color:var(--muted); font-size:.9rem; }
+footer a { margin-right:16px; }
+@media (max-width:640px) {
+  nav { gap:0 14px; font-size:.95rem; }
+  nav a { padding:4px 0; }
+  .brand { padding:12px 0 4px; }
+  .top .wrap { padding-bottom:6px; }
+  .hero { padding:44px 0; background-image:none; }
+  .about { flex-direction:column; align-items:flex-start; }
+  .cards { grid-template-columns:1fr; }
+}
